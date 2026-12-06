@@ -5,12 +5,13 @@ permalink: /privacy/
 
 # Chipfold Privacy Policy
 
-_Last updated: 6 December 2026_
+_Last updated: 7 December 2026_
 
 Chipfold is a retro arcade, pocket pet and pixel studio app made by Veerasak Kritsanapraphan ("I", "me").
 This policy explains what happens to your information when you use it. The short version: **everything
 stays on your phone. I don't collect, store, sell or share any of your data.** The exceptions are Apple's
-own services you choose to use (Game Center and the App Store) and YouTube's player in Hinge TV, described below.
+own services you choose to use (Game Center and the App Store) and YouTube's player in Hinge TV, which
+collects some data that isn't linked to you, described below.
 
 ## What Chipfold keeps, and where
 
@@ -47,8 +48,11 @@ of them later in the Settings app.
 Hinge TV plays music videos from YouTube in YouTube's own embedded player. Chipfold uses YouTube API
 Services for this, so when you watch, you're also agreeing to the
 [YouTube Terms of Service](https://www.youtube.com/t/terms), and Google handles what the player
-collects under the [Google Privacy Policy](https://policies.google.com/privacy). YouTube may show its
-own ads in the player. Chipfold doesn't see or keep anything about what you watch beyond the links
+collects under the [Google Privacy Policy](https://policies.google.com/privacy). While you watch, the
+player can collect a device identifier, how you use the player, advertising data and diagnostic data,
+for YouTube's ads, analytics and to make playback work. This isn't linked to your identity: Hinge TV
+never signs you in to Google, the app doesn't use Apple's advertising identifier, and nothing is used
+to track you across other companies' apps or websites. YouTube may show its own ads in the player. Chipfold doesn't see or keep anything about what you watch beyond the links
 you add and the credits you type, which stay on your phone. To look up a video's title, the app asks
 YouTube's public oEmbed address for it, which sends only the video's link. You can revoke Chipfold's
 access through Google's [security settings](https://security.google.com/settings/security/permissions)
@@ -83,7 +87,8 @@ only way anything leaves Chipfold, and the app you share to has its own privacy 
 
 ## Children
 
-Chipfold doesn't collect personal information from anyone, including children under 13.
+Chipfold doesn't collect personal information from anyone, including children under 13. YouTube's player in
+Hinge TV works as described above.
 
 ## Changes
 
