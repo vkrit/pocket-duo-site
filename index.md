@@ -1,8 +1,8 @@
 ---
-title: Pocket Duo
+title: Chipfold
 ---
 
-# Pocket Duo
+# Chipfold
 
 A pocket-sized retro arcade with a pixel pet and a tiny studio, made for phones that fold and fun on every iPhone.
 
@@ -15,5 +15,5 @@ Everything stays on your phone. Read the [privacy policy](privacy/).
 
 ## Support
 
-Found a bug or have an idea? Email [veerasak.kritsanapraphan@gmail.com](mailto:veerasak.kritsanapraphan@gmail.com?subject=Pocket%20Duo).
+Found a bug or have an idea? Email [veerasak.kritsanapraphan@gmail.com](mailto:veerasak.kritsanapraphan@gmail.com?subject=Chipfold).
 Please include your iPhone model and iOS version.
